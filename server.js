@@ -66,7 +66,7 @@ socket.on('joinRoom', ({ username, room})=>{
     
     })
 
-    //Listern for chat message
+    //Listen for chat message
 
     socket.on('chatMessage', (msg)=> {
         const user = getCurrentUser(socket.id);
